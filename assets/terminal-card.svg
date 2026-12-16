@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 264" width="880" height="264" role="img" aria-label="VirtualBrainz Cyber Terminal Card">
+  <defs>
+    <linearGradient id="bgCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a031c"/>
+      <stop offset="55%" stop-color="#14082e"/>
+      <stop offset="100%" stop-color="#090418"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1f0b40"/>
+      <stop offset="100%" stop-color="#0d1838"/>
+    </linearGradient>
+    <linearGradient id="frameNeon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff2a85"/>
+      <stop offset="50%" stop-color="#b967ff"/>
+      <stop offset="100%" stop-color="#00f0ff"/>
+    </linearGradient>
+    <linearGradient id="meterPink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff2a85"/>
+      <stop offset="100%" stop-color="#ff71ce"/>
+    </linearGradient>
+    <linearGradient id="meterCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="#05ffa1"/>
+    </linearGradient>
+    <linearGradient id="meterPurple" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b967ff"/>
+      <stop offset="100%" stop-color="#00f0ff"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.8" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .blink { animation: blink 1.1s steps(2, start) infinite; }
+      .floatBot { animation: floatB 4s ease-in-out infinite; }
+      @keyframes blink { to { visibility: hidden; } }
+      @keyframes floatB {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-5px); }
+      }
+    </style>
+  </defs>
+
+  <!-- Main Card -->
+  <rect x="6" y="6" width="868" height="252" rx="16" fill="url(#bgCard)" stroke="url(#frameNeon)" stroke-width="2" filter="url(#glow)"/>
+
+  <!-- Window Title Bar -->
+  <path d="M6 22 C6 13 13 6 22 6 L858 6 C867 6 874 13 874 22 L874 42 L6 42 Z" fill="url(#barGrad)"/>
+  <line x1="6" y1="42" x2="874" y2="42" stroke="#ff2a85" stroke-opacity="0.45" stroke-width="1.2"/>
+
+  <!-- Neon Window Dots -->
+  <circle cx="28" cy="24" r="6" fill="#ff2a85" filter="url(#glow)"/>
+  <circle cx="48" cy="24" r="6" fill="#fffb96"/>
+  <circle cx="68" cy="24" r="6" fill="#05ffa1" filter="url(#glow)"/>
+
+  <text x="440" y="28" text-anchor="middle" font-family="Consolas, 'Fira Code', monospace" font-size="13" fill="#00f0ff" letter-spacing="1.2">
+    virtualbrainz@neo-tokyo: ~/profile.sh ♡
+  </text>
+
+  <!-- Terminal Content (Left Side) -->
+  <g font-family="Consolas, 'Fira Code', monospace" font-size="13.8">
+    <text x="30" y="74" fill="#ff71ce" font-weight="700">➜</text>
+    <text x="48" y="74" fill="#00f0ff">~</text>
+    <text x="66" y="74" fill="#b967ff">whoami</text>
+    <text x="48" y="96" fill="#f5e9ff">VirtualBrainz — Web Developer con alma de neón &amp; corazón kawaii (っ◔◡◔)っ ♥</text>
+
+    <text x="30" y="128" fill="#ff71ce" font-weight="700">➜</text>
+    <text x="48" y="128" fill="#00f0ff">~</text>
+    <text x="66" y="128" fill="#b967ff">cat ./skills.json</text>
+    <text x="48" y="150" fill="#05ffa1">{ "web": ["HTML5", "CSS3", "TypeScript", "Laravel / Blade"], "vibe": "cyber-kawaii" }</text>
+
+    <text x="30" y="182" fill="#ff71ce" font-weight="700">➜</text>
+    <text x="48" y="182" fill="#00f0ff">~</text>
+    <text x="66" y="182" fill="#b967ff">status --mission</text>
+    <text x="48" y="204" fill="#fffb96">[ACTIVE] Construyendo sitios web, tiendas online &amp; interfaces del futuro ✦</text>
+
+    <text x="30" y="236" fill="#ff71ce" font-weight="700">➜</text>
+    <text x="48" y="236" fill="#00f0ff">~</text>
+    <text x="66" y="236" fill="#e6faff">ready_to_code --mode=neon</text>
+    <rect x="275" y="223" width="9" height="16" rx="1.5" fill="#05ffa1" class="blink"/>
+  </g>
+
+  <!-- Vertical Separator -->
+  <line x1="652" y1="58" x2="652" y2="240" stroke="#b967ff" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="4 4"/>
+
+  <!-- Right HUD Panel: Cute Status + Neon Meters -->
+  <g transform="translate(672, 58)">
+    <!-- Mini Kawaii Cyber Mascot -->
+    <g class="floatBot" transform="translate(52, 0)" filter="url(#glow)">
+      <rect x="8" y="14" width="66" height="44" rx="14" fill="#13062c" stroke="#00f0ff" stroke-width="2"/>
+      <!-- Antenna -->
+      <line x1="41" y1="4" x2="41" y2="14" stroke="#ff71ce" stroke-width="2"/>
+      <circle cx="41" cy="3" r="3.5" fill="#05ffa1"/>
+      <!-- Eyes -->
+      <circle cx="29" cy="34" r="4" fill="#ff71ce"/>
+      <circle cx="53" cy="34" r="4" fill="#ff71ce"/>
+      <circle cx="28" cy="32.5" r="1.3" fill="#ffffff"/>
+      <circle cx="52" cy="32.5" r="1.3" fill="#ffffff"/>
+      <!-- Smile -->
+      <path d="M36 44 Q41 49 46 44" fill="none" stroke="#05ffa1" stroke-width="2" stroke-linecap="round"/>
+    </g>
+
+    <!-- HUD Bars -->
+    <g font-family="Consolas, 'Fira Code', monospace" font-size="11" letter-spacing="1">
+      <text x="0" y="88" fill="#ff71ce">KAWAII LVL</text>
+      <text x="176" y="88" text-anchor="end" fill="#fff0fb">100%</text>
+      <rect x="0" y="94" width="176" height="9" rx="4.5" fill="#1c0d3a"/>
+      <rect x="0" y="94" width="176" height="9" rx="4.5" fill="url(#meterPink)" filter="url(#glow)"/>
+
+      <text x="0" y="126" fill="#00f0ff">NEON POWER</text>
+      <text x="176" y="126" text-anchor="end" fill="#e6faff">100%</text>
+      <rect x="0" y="132" width="176" height="9" rx="4.5" fill="#1c0d3a"/>
+      <rect x="0" y="132" width="176" height="9" rx="4.5" fill="url(#meterCyan)" filter="url(#glow)"/>
+
+      <text x="0" y="164" fill="#b967ff">CODE ENERGY</text>
+      <text x="176" y="164" text-anchor="end" fill="#e6faff">99%</text>
+      <rect x="0" y="170" width="176" height="9" rx="4.5" fill="#1c0d3a"/>
+      <rect x="0" y="170" width="170" height="9" rx="4.5" fill="url(#meterPurple)" filter="url(#glow)"/>
+    </g>
+  </g>
+</svg>

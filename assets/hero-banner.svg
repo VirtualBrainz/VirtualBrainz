@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="VirtualBrainz Cyber Kawaii Neon Banner">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#070214"/>
+      <stop offset="52%" stop-color="#140730"/>
+      <stop offset="78%" stop-color="#280b4a"/>
+      <stop offset="100%" stop-color="#0b031d"/>
+    </linearGradient>
+
+    <linearGradient id="sunGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffb96"/>
+      <stop offset="45%" stop-color="#ff71ce"/>
+      <stop offset="100%" stop-color="#b967ff"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff71ce"/>
+      <stop offset="35%" stop-color="#fff0fb"/>
+      <stop offset="68%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="#05ffa1"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff2a85"/>
+      <stop offset="50%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="#05ffa1"/>
+    </linearGradient>
+
+    <linearGradient id="gridGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff2a85" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0.18"/>
+    </linearGradient>
+
+    <radialGradient id="ambientPink" cx="50%" cy="68%" r="46%">
+      <stop offset="0%" stop-color="#ff2a85" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#b967ff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#070214" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="neonStrong" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur1"/>
+      <feGaussianBlur stdDeviation="12" result="blur2"/>
+      <feMerge>
+        <feMergeNode in="blur2"/>
+        <feMergeNode in="blur1"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="neonSoft" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="frameClip">
+      <rect x="6" y="6" width="888" height="288" rx="18"/>
+    </clipPath>
+
+    <clipPath id="sunClip">
+      <circle cx="450" cy="190" r="78"/>
+    </clipPath>
+
+    <style>
+      .twinkle { animation: twinkle 3.2s ease-in-out infinite; }
+      .twinkle2 { animation: twinkle 4.4s ease-in-out infinite 1.1s; }
+      .twinkle3 { animation: twinkle 2.7s ease-in-out infinite 0.5s; }
+      .floatSlow { animation: floatY 4.5s ease-in-out infinite; }
+      .floatAlt { animation: floatY 5.2s ease-in-out infinite 1.2s; }
+      .pulseNeon { animation: pulse 3s ease-in-out infinite; }
+      .scanBeam { animation: scan 5.5s linear infinite; }
+      .glitchCyan { animation: glitchA 4.8s infinite; }
+      .glitchPink { animation: glitchB 4.8s infinite; }
+      .barAnim1 { animation: eq 1.4s ease-in-out infinite; transform-origin: center bottom; }
+      .barAnim2 { animation: eq 1.9s ease-in-out infinite 0.3s; transform-origin: center bottom; }
+      .barAnim3 { animation: eq 1.2s ease-in-out infinite 0.6s; transform-origin: center bottom; }
+
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.25; }
+        50% { opacity: 1; }
+      }
+      @keyframes floatY {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-7px); }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.85; }
+        50% { opacity: 1; }
+      }
+      @keyframes scan {
+        0% { transform: translateY(-30px); opacity: 0; }
+        15% { opacity: 0.22; }
+        85% { opacity: 0.22; }
+        100% { transform: translateY(310px); opacity: 0; }
+      }
+      @keyframes glitchA {
+        0%, 92%, 100% { transform: translate(0, 0); opacity: 0.45; }
+        94% { transform: translate(-3px, -1px); opacity: 0.8; }
+        96% { transform: translate(2px, 1px); opacity: 0.5; }
+      }
+      @keyframes glitchB {
+        0%, 92%, 100% { transform: translate(0, 0); opacity: 0.45; }
+        94% { transform: translate(3px, 1px); opacity: 0.8; }
+        96% { transform: translate(-2px, -1px); opacity: 0.5; }
+      }
+      @keyframes eq {
+        0%, 100% { transform: scaleY(0.4); }
+        50% { transform: scaleY(1); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frameClip)">
+    <!-- Sky background -->
+    <rect x="0" y="0" width="900" height="300" fill="url(#sky)"/>
+    <rect x="0" y="0" width="900" height="300" fill="url(#ambientPink)"/>
+
+    <!-- Twinkling Stars & Kawaii Sparkles -->
+    <g fill="#ffffff">
+      <circle cx="80" cy="48" r="1.4" class="twinkle"/>
+      <circle cx="155" cy="72" r="1.8" fill="#00f0ff" class="twinkle2"/>
+      <circle cx="220" cy="36" r="1.2" class="twinkle3"/>
+      <circle cx="310" cy="58" r="1.5" fill="#ff71ce" class="twinkle"/>
+      <circle cx="595" cy="44" r="1.5" fill="#05ffa1" class="twinkle2"/>
+      <circle cx="670" cy="68" r="1.8" fill="#ff71ce" class="twinkle3"/>
+      <circle cx="745" cy="39" r="1.4" class="twinkle"/>
+      <circle cx="825" cy="62" r="1.6" fill="#00f0ff" class="twinkle2"/>
+      <circle cx="115" cy="145" r="1.3" fill="#fffb96" class="twinkle3"/>
+      <circle cx="790" cy="140" r="1.4" fill="#fffb96" class="twinkle"/>
+    </g>
+
+    <!-- 4-point kawaii sparkles -->
+    <g filter="url(#neonSoft)">
+      <path d="M188 92 L191 100 L199 103 L191 106 L188 114 L185 106 L177 103 L185 100 Z" fill="#ff71ce" class="twinkle"/>
+      <path d="M715 88 L718 96 L726 99 L718 102 L715 110 L712 102 L704 99 L712 96 Z" fill="#00f0ff" class="twinkle2"/>
+      <path d="M268 158 L270 164 L276 166 L270 168 L268 174 L266 168 L260 166 L266 164 Z" fill="#05ffa1" class="twinkle3"/>
+      <path d="M638 154 L640 160 L646 162 L640 164 L638 170 L636 164 L630 162 L636 160 Z" fill="#fffb96" class="twinkle"/>
+    </g>
+
+    <!-- Synthwave Neon Moon / Sun with scan cuts -->
+    <g filter="url(#neonStrong)" opacity="0.72">
+      <circle cx="450" cy="190" r="78" fill="url(#sunGrad)"/>
+    </g>
+    <g clip-path="url(#sunClip)">
+      <circle cx="450" cy="190" r="78" fill="url(#sunGrad)" opacity="0.82"/>
+      <rect x="360" y="180" width="180" height="4" fill="#140730"/>
+      <rect x="360" y="191" width="180" height="5" fill="#140730"/>
+      <rect x="360" y="203" width="180" height="6" fill="#140730"/>
+      <rect x="360" y="216" width="180" height="7" fill="#140730"/>
+    </g>
+
+    <!-- Distant Neon Skyline Silhouette -->
+    <path d="M0 210 L42 210 L42 184 L68 184 L68 210 L95 210 L95 170 L125 170 L125 192 L150 192 L150 210 L210 210 L210 178 L238 178 L238 210 L665 210 L665 182 L695 182 L695 164 L728 164 L728 210 L768 210 L768 175 L805 175 L805 195 L845 195 L845 168 L875 168 L875 210 L900 210 L900 214 L0 214 Z" fill="#110528" opacity="0.9"/>
+
+    <!-- Synthwave Perspective Grid -->
+    <g stroke="url(#gridGlow)" stroke-width="1.2" opacity="0.72">
+      <!-- Horizon neon line -->
+      <line x1="0" y1="212" x2="900" y2="212" stroke="#ff71ce" stroke-width="2" filter="url(#neonSoft)"/>
+      <!-- Horizontal perspective lines -->
+      <line x1="0" y1="224" x2="900" y2="224"/>
+      <line x1="0" y1="239" x2="900" y2="239"/>
+      <line x1="0" y1="258" x2="900" y2="258"/>
+      <line x1="0" y1="282" x2="900" y2="282"/>
+      <!-- Perspective rays -->
+      <line x1="450" y1="212" x2="450" y2="300"/>
+      <line x1="390" y1="212" x2="310" y2="300"/>
+      <line x1="330" y1="212" x2="170" y2="300"/>
+      <line x1="270" y1="212" x2="30" y2="300"/>
+      <line x1="210" y1="212" x2="-110" y2="300"/>
+      <line x1="510" y1="212" x2="590" y2="300"/>
+      <line x1="570" y1="212" x2="730" y2="300"/>
+      <line x1="630" y1="212" x2="870" y2="300"/>
+      <line x1="690" y1="212" x2="1010" y2="300"/>
+    </g>
+
+    <!-- Floating Cyber-Kawaii Cat Holo Emblem (Left) -->
+    <g class="floatSlow" transform="translate(88, 108)" filter="url(#neonSoft)">
+      <!-- Cat ears + head visor -->
+      <path d="M12 24 L20 2 L35 18 L57 18 L72 2 L80 24 C86 32 86 56 76 64 C66 72 26 72 16 64 C6 56 6 32 12 24 Z" fill="#13062c" stroke="#ff71ce" stroke-width="2.2"/>
+      <!-- Inner ears -->
+      <polygon points="18,21 22,10 30,19" fill="#00f0ff" opacity="0.85"/>
+      <polygon points="74,21 70,10 62,19" fill="#00f0ff" opacity="0.85"/>
+      <!-- Cyber visor screen -->
+      <rect x="18" y="28" width="56" height="26" rx="10" fill="#080218" stroke="#00f0ff" stroke-width="1.6"/>
+      <!-- Kawaii happy eyes ^ ^ -->
+      <path d="M28 43 Q33 35 38 43" fill="none" stroke="#05ffa1" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M54 43 Q59 35 64 43" fill="none" stroke="#05ffa1" stroke-width="2.4" stroke-linecap="round"/>
+      <!-- Kawaii blush & mouth -->
+      <ellipse cx="26" cy="47" rx="4" ry="2" fill="#ff2a85" opacity="0.75"/>
+      <ellipse cx="66" cy="47" rx="4" ry="2" fill="#ff2a85" opacity="0.75"/>
+      <path d="M43 46 Q46 50 49 46" fill="none" stroke="#ff71ce" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+
+    <!-- Floating Kawaii Heart + Cyber Ring (Right) -->
+    <g class="floatAlt" transform="translate(736, 110)" filter="url(#neonSoft)">
+      <circle cx="38" cy="38" r="32" fill="#13062c" fill-opacity="0.75" stroke="#00f0ff" stroke-width="1.8" stroke-dasharray="10 5"/>
+      <circle cx="38" cy="38" r="24" fill="none" stroke="#b967ff" stroke-width="1.2" opacity="0.85"/>
+      <path d="M38 51 C38 51 22 41 22 31 C22 25.5 26.5 22 31 22 C34.5 22 36.8 24 38 26.5 C39.2 24 41.5 22 45 22 C49.5 22 54 25.5 54 31 C54 41 38 51 38 51 Z" fill="#ff2a85" stroke="#fff0fb" stroke-width="1.4"/>
+      <circle cx="30" cy="29" r="2" fill="#ffffff" opacity="0.85"/>
+    </g>
+
+    <!-- HUD Top Metadata Bar -->
+    <g font-family="Consolas, 'Fira Code', monospace" font-size="11" letter-spacing="1.6">
+      <text x="32" y="34" fill="#00f0ff" opacity="0.9">SYS://NEO-TOKYO.NODE_01</text>
+      <circle cx="212" cy="30" r="3.5" fill="#05ffa1" filter="url(#neonSoft)" class="twinkle3"/>
+      <text x="223" y="34" fill="#05ffa1">ONLINE</text>
+
+      <!-- Mini neon equalizer bars -->
+      <g transform="translate(745, 22)" fill="#ff71ce">
+        <rect x="0" y="0" width="3" height="12" rx="1.5" class="barAnim1"/>
+        <rect x="6" y="0" width="3" height="12" rx="1.5" fill="#00f0ff" class="barAnim2"/>
+        <rect x="12" y="0" width="3" height="12" rx="1.5" fill="#05ffa1" class="barAnim3"/>
+        <rect x="18" y="0" width="3" height="12" rx="1.5" fill="#b967ff" class="barAnim1"/>
+      </g>
+      <text x="778" y="34" fill="#ff71ce" opacity="0.95">KAWAII.EXE</text>
+    </g>
+
+    <!-- Main Glitch/Neon Title -->
+    <g text-anchor="middle" font-family="'Segoe UI', 'Trebuchet MS', sans-serif" font-weight="900" letter-spacing="7">
+      <text x="450" y="138" font-size="58" fill="#00f0ff" class="glitchCyan" filter="url(#neonSoft)">VIRTUALBRAINZ</text>
+      <text x="450" y="138" font-size="58" fill="#ff2a85" class="glitchPink" filter="url(#neonSoft)">VIRTUALBRAINZ</text>
+      <text x="450" y="138" font-size="58" fill="url(#titleGrad)" filter="url(#neonStrong)" class="pulseNeon">VIRTUALBRAINZ</text>
+    </g>
+
+    <!-- Subtitle Pill -->
+    <g transform="translate(220, 158)">
+      <rect x="0" y="0" width="460" height="32" rx="16" fill="#0c0420" fill-opacity="0.82" stroke="url(#borderGrad)" stroke-width="1.5" filter="url(#neonSoft)"/>
+      <text x="230" y="21" text-anchor="middle" font-family="Consolas, 'Fira Code', monospace" font-size="13.5" font-weight="700" fill="#e6faff" letter-spacing="2">
+        ✧･ﾟ: * NEURAL LINK ONLINE • CYBER KAWAII DEV * :･ﾟ✧
+      </text>
+    </g>
+
+    <!-- Bottom HUD Tag -->
+    <text x="450" y="276" text-anchor="middle" font-family="Consolas, 'Fira Code', monospace" font-size="11.5" fill="#ff71ce" letter-spacing="3" filter="url(#neonSoft)">
+      [ FULL-STACK WEB • NEON UI • CREATIVE CODE ♡ ]
+    </text>
+
+    <!-- Sweeping Holographic Scanline -->
+    <rect x="0" y="0" width="900" height="22" fill="url(#borderGrad)" class="scanBeam" opacity="0.14"/>
+
+    <!-- Corner Cyberpunk HUD Brackets -->
+    <g stroke="#00f0ff" stroke-width="2.5" fill="none" filter="url(#neonSoft)" opacity="0.9">
+      <path d="M22 44 L22 22 L44 22"/>
+      <path d="M856 22 L878 22 L878 44"/>
+      <path d="M22 256 L22 278 L44 278" stroke="#ff71ce"/>
+      <path d="M856 278 L878 278 L878 256" stroke="#ff71ce"/>
+    </g>
+  </g>
+
+  <!-- Outer Neon Frame -->
+  <rect x="6" y="6" width="888" height="288" rx="18" fill="none" stroke="url(#borderGrad)" stroke-width="2.4" filter="url(#neonSoft)"/>
+</svg>
