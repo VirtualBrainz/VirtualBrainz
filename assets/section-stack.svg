@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 54" width="880" height="54" role="img" aria-label="Tech Stack Section">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 50" width="880" height="50" role="img" aria-label="Core Competencies and Tech Stack">
   <defs>
     <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#ff2a85"/>
-      <stop offset="50%" stop-color="#b967ff"/>
-      <stop offset="100%" stop-color="#00f0ff"/>
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#00ff9d"/>
     </linearGradient>
     <filter id="glow" x="-15%" y="-40%" width="130%" height="180%">
-      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
-  <line x1="20" y1="27" x2="235" y2="27" stroke="url(#g)" stroke-width="1.6" opacity="0.65"/>
-  <line x1="645" y1="27" x2="860" y2="27" stroke="url(#g)" stroke-width="1.6" opacity="0.65"/>
-  <polygon points="255,9 625,9 641,27 625,45 255,45 239,27" fill="#0d0422" stroke="url(#g)" stroke-width="1.8" filter="url(#glow)"/>
-  <text x="440" y="32" text-anchor="middle" font-family="Consolas, 'Fira Code', monospace" font-size="15.5" font-weight="700" fill="#fff0fb" letter-spacing="3" filter="url(#glow)">
-    ⚡ CYBER ARSENAL • STACK ♡
+  <line x1="20" y1="25" x2="185" y2="25" stroke="url(#g)" stroke-width="1.4" opacity="0.6"/>
+  <line x1="695" y1="25" x2="860" y2="25" stroke="url(#g)" stroke-width="1.4" opacity="0.6"/>
+  <polygon points="202,8 678,8 692,25 678,42 202,42 188,25" fill="#071022" stroke="url(#g)" stroke-width="1.6" filter="url(#glow)"/>
+  <text x="440" y="30" text-anchor="middle" font-family="Consolas, 'Fira Code', monospace" font-size="14" font-weight="700" fill="#e2f8ff" letter-spacing="2.8" filter="url(#glow)">
+    01 // CORE COMPETENCIES &amp; TECH STACK
   </text>
 </svg>
