@@ -110,13 +110,33 @@
 
 <img src="assets/neon-divider.svg" width="100%" alt="Divider" />
 
-<!-- 03 // ENGINEERING TELEMETRY & ANALYTICS -->
+<!-- 03 // GLOBAL OPERATIONS · WORLD CLOCK & WEATHER -->
+<img src="assets/section-telemetry.svg" width="100%" alt="Global Operations World Clock and Weather" />
+
+<br/>
+
+<img src="assets/world-telemetry.svg" width="100%" alt="Global World Clock and Weather Telemetry" />
+
+<br/>
+
+<img src="assets/neon-divider.svg" width="100%" alt="Divider" />
+
+<!-- 04 // ENGINEERING TELEMETRY & ANALYTICS -->
 <img src="assets/section-stats.svg" width="100%" alt="Engineering Telemetry and Analytics" />
 
 <br/>
 
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=VirtualBrainz&theme=github_dark" width="100%" alt="GitHub Profile Summary Details" />
+
+<br/><br/>
+
 <img height="175" src="https://github-readme-stats.vercel.app/api?username=VirtualBrainz&show_icons=true&bg_color=0b1120&border_color=1e293b&border_radius=8&title_color=f1f5f9&icon_color=38bdf8&text_color=94a3b8&ring_color=38bdf8" alt="GitHub Stats" />
 <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VirtualBrainz&layout=compact&bg_color=0b1120&border_color=1e293b&border_radius=8&title_color=f1f5f9&text_color=94a3b8" alt="Top Languages" />
+
+<br/><br/>
+
+<img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=VirtualBrainz&theme=github_dark&utcOffset=-6" alt="Productive Time UTC-6" />
+<img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=VirtualBrainz&theme=github_dark" alt="Repos per Language" />
 
 <br/><br/>
 
