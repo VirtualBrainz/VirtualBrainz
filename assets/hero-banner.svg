@@ -1,203 +1,148 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="VirtualBrainz Enterprise Cyberpunk Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="VirtualBrainz Engineering and Cybersecurity Profile">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#050811"/>
-      <stop offset="50%" stop-color="#0a1124"/>
-      <stop offset="100%" stop-color="#060a16"/>
+      <stop offset="0%" stop-color="#070b12"/>
+      <stop offset="55%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#070b12"/>
+    </linearGradient>
+
+    <radialGradient id="ambient" cx="30%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#1e3a8a" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#070b12" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="topHighlight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#e0f2fe" stop-opacity="0.8"/>
+      <stop offset="75%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0"/>
     </linearGradient>
 
     <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#e2f8ff"/>
-      <stop offset="45%" stop-color="#00f0ff"/>
-      <stop offset="100%" stop-color="#3b82f6"/>
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="70%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#7dd3fc"/>
     </linearGradient>
 
-    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#00f0ff"/>
-      <stop offset="50%" stop-color="#3b82f6"/>
-      <stop offset="100%" stop-color="#00ff9d"/>
+    <linearGradient id="sweepGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
     </linearGradient>
 
-    <linearGradient id="gridLine" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0.08"/>
-    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
 
-    <radialGradient id="coreGlow" cx="50%" cy="52%" r="48%">
-      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.16"/>
-      <stop offset="60%" stop-color="#2563eb" stop-opacity="0.07"/>
-      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    <radialGradient id="gridFade" cx="50%" cy="50%" r="55%">
+      <stop offset="20%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </radialGradient>
 
-    <filter id="neonStrong" x="-25%" y="-25%" width="150%" height="150%">
-      <feGaussianBlur stdDeviation="4.5" result="b1"/>
-      <feGaussianBlur stdDeviation="10" result="b2"/>
-      <feMerge>
-        <feMergeNode in="b2"/>
-        <feMergeNode in="b1"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
+    <mask id="gridMask">
+      <rect x="0" y="0" width="900" height="260" fill="url(#gridFade)"/>
+    </mask>
 
-    <filter id="neonSoft" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="2.5" result="b"/>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
       <feMerge>
         <feMergeNode in="b"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
 
-    <pattern id="techGrid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#00f0ff" stroke-opacity="0.06" stroke-width="1"/>
-    </pattern>
-
-    <clipPath id="frameClip">
-      <rect x="6" y="6" width="888" height="288" rx="14"/>
+    <clipPath id="clip">
+      <rect x="1" y="1" width="898" height="258" rx="12"/>
     </clipPath>
 
     <style>
-      .scanBeam { animation: scan 6s linear infinite; }
-      .pulseSlow { animation: pulse 3.2s ease-in-out infinite; }
-      .glitchCyan { animation: glitchA 5.5s infinite; }
-      .glitchRed { animation: glitchB 5.5s infinite; }
-      .rotSlow { animation: spin 18s linear infinite; transform-origin: 790px 150px; }
-      .eq1 { animation: eq 1.5s ease-in-out infinite; transform-origin: center bottom; }
-      .eq2 { animation: eq 2.1s ease-in-out infinite 0.3s; transform-origin: center bottom; }
-      .eq3 { animation: eq 1.3s ease-in-out infinite 0.5s; transform-origin: center bottom; }
-
-      @keyframes scan {
-        0% { transform: translateY(-24px); opacity: 0; }
-        12% { opacity: 0.2; }
-        88% { opacity: 0.2; }
-        100% { transform: translateY(310px); opacity: 0; }
-      }
+      .pulseDot { animation: pulse 3s ease-in-out infinite; }
+      .nodePulse { animation: nodeP 4s ease-in-out infinite; }
+      .nodePulse2 { animation: nodeP 4s ease-in-out infinite 2s; }
+      .sweep { animation: sweepX 9s ease-in-out infinite; }
       @keyframes pulse {
-        0%, 100% { opacity: 0.78; }
+        0%, 100% { opacity: 0.55; }
         50% { opacity: 1; }
       }
-      @keyframes glitchA {
-        0%, 93%, 100% { transform: translate(0, 0); opacity: 0.35; }
-        95% { transform: translate(-2.5px, 0); opacity: 0.75; }
-        97% { transform: translate(1.5px, 0); opacity: 0.45; }
+      @keyframes nodeP {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 0.95; }
       }
-      @keyframes glitchB {
-        0%, 93%, 100% { transform: translate(0, 0); opacity: 0.25; }
-        95% { transform: translate(2.5px, 0); opacity: 0.65; }
-        97% { transform: translate(-1.5px, 0); opacity: 0.35; }
-      }
-      @keyframes spin {
-        from { transform: rotate(0deg); }
-        to { transform: rotate(360deg); }
-      }
-      @keyframes eq {
-        0%, 100% { transform: scaleY(0.35); }
-        50% { transform: scaleY(1); }
+      @keyframes sweepX {
+        0% { transform: translateX(-320px); }
+        100% { transform: translateX(960px); }
       }
     </style>
   </defs>
 
-  <g clip-path="url(#frameClip)">
-    <!-- Base dark enterprise backdrop -->
-    <rect x="0" y="0" width="900" height="300" fill="url(#bg)"/>
-    <rect x="0" y="0" width="900" height="300" fill="url(#techGrid)"/>
-    <rect x="0" y="0" width="900" height="300" fill="url(#coreGlow)"/>
+  <g clip-path="url(#clip)">
+    <!-- Base -->
+    <rect x="0" y="0" width="900" height="260" fill="url(#bg)"/>
+    <rect x="0" y="0" width="900" height="260" fill="url(#grid)" mask="url(#gridMask)"/>
+    <rect x="0" y="0" width="900" height="260" fill="url(#ambient)"/>
 
-    <!-- Perspective Cyber Horizon Grid (Subtle) -->
-    <g stroke="url(#gridLine)" stroke-width="1" opacity="0.55">
-      <line x1="0" y1="226" x2="900" y2="226" stroke="#00f0ff" stroke-opacity="0.7" stroke-width="1.4"/>
-      <line x1="0" y1="242" x2="900" y2="242"/>
-      <line x1="0" y1="262" x2="900" y2="262"/>
-      <line x1="0" y1="286" x2="900" y2="286"/>
-      <line x1="450" y1="226" x2="450" y2="300"/>
-      <line x1="360" y1="226" x2="250" y2="300"/>
-      <line x1="270" y1="226" x2="60" y2="300"/>
-      <line x1="540" y1="226" x2="650" y2="300"/>
-      <line x1="630" y1="226" x2="840" y2="300"/>
+    <!-- Subtle light sweep -->
+    <rect x="0" y="0" width="240" height="260" fill="url(#sweepGrad)" class="sweep"/>
+
+    <!-- Top specular edge -->
+    <line x1="80" y1="1.5" x2="820" y2="1.5" stroke="url(#topHighlight)" stroke-width="1.5"/>
+
+    <!-- Minimalist Network Topology (Right Side) -->
+    <g transform="translate(610, 42)" stroke="#1e293b" stroke-width="1.2" fill="none">
+      <!-- Subtle mesh links -->
+      <line x1="40" y1="36" x2="130" y2="20" stroke="#38bdf8" stroke-opacity="0.22"/>
+      <line x1="130" y1="20" x2="215" y2="62" stroke="#38bdf8" stroke-opacity="0.22"/>
+      <line x1="40" y1="36" x2="95" y2="108" stroke="#38bdf8" stroke-opacity="0.18"/>
+      <line x1="95" y1="108" x2="215" y2="62" stroke="#38bdf8" stroke-opacity="0.26"/>
+      <line x1="95" y1="108" x2="178" y2="148" stroke="#38bdf8" stroke-opacity="0.22"/>
+      <line x1="215" y1="62" x2="178" y2="148" stroke="#10b981" stroke-opacity="0.22"/>
+      <line x1="40" y1="36" x2="18" y2="134" stroke="#64748b" stroke-opacity="0.2"/>
+      <line x1="18" y1="134" x2="95" y2="108" stroke="#64748b" stroke-opacity="0.2"/>
+
+      <!-- Animated subtle data packet -->
+      <circle r="2" fill="#38bdf8" filter="url(#softGlow)">
+        <animateMotion dur="5s" repeatCount="indefinite" path="M40 36 L130 20 L215 62 L178 148"/>
+      </circle>
+      <circle r="1.8" fill="#10b981" filter="url(#softGlow)">
+        <animateMotion dur="6.5s" repeatCount="indefinite" path="M18 134 L95 108 L215 62"/>
+      </circle>
+
+      <!-- Nodes -->
+      <circle cx="40" cy="36" r="3.5" fill="#0b1120" stroke="#38bdf8" stroke-width="1.4" class="nodePulse"/>
+      <circle cx="130" cy="20" r="3" fill="#0b1120" stroke="#64748b" stroke-width="1.2"/>
+      <circle cx="215" cy="62" r="4" fill="#0b1120" stroke="#38bdf8" stroke-width="1.5" class="nodePulse2"/>
+      <circle cx="95" cy="108" r="4.5" fill="#0b1120" stroke="#10b981" stroke-width="1.5" class="nodePulse"/>
+      <circle cx="178" cy="148" r="3.5" fill="#0b1120" stroke="#38bdf8" stroke-width="1.3"/>
+      <circle cx="18" cy="134" r="2.8" fill="#0b1120" stroke="#475569" stroke-width="1.2"/>
     </g>
 
-    <!-- Circuit Traces Left & Right -->
-    <g stroke="#00f0ff" stroke-width="1.2" fill="none" opacity="0.45">
-      <path d="M24 84 L74 84 L96 106 L160 106"/>
-      <path d="M24 206 L82 206 L104 184 L168 184"/>
-      <path d="M876 84 L826 84 L804 106 L740 106"/>
-      <path d="M876 206 L818 206 L796 184 L732 184"/>
-    </g>
-    <!-- Animated Data Pulses on Circuits -->
-    <circle r="2.6" fill="#00ff9d" filter="url(#neonSoft)">
-      <animateMotion dur="3.4s" repeatCount="indefinite" path="M24 84 L74 84 L96 106 L160 106"/>
-    </circle>
-    <circle r="2.6" fill="#00f0ff" filter="url(#neonSoft)">
-      <animateMotion dur="3.8s" repeatCount="indefinite" path="M876 206 L818 206 L796 184 L732 184"/>
-    </circle>
-
-    <!-- Left Emblem: Cybersecurity Hex Shield -->
-    <g transform="translate(68, 108)" filter="url(#neonSoft)">
-      <polygon points="42,2 78,22 78,64 42,84 6,64 6,22" fill="#081226" fill-opacity="0.88" stroke="#00f0ff" stroke-width="1.8"/>
-      <polygon points="42,10 70,26 70,60 42,76 14,60 14,26" fill="none" stroke="#3b82f6" stroke-width="1" stroke-dasharray="6 3"/>
-      <!-- Shield icon -->
-      <path d="M42 22 L58 29 L58 44 C58 55 51 62 42 66 C33 62 26 55 26 44 L26 29 Z" fill="#0a1930" stroke="#00ff9d" stroke-width="1.8"/>
-      <path d="M35 44 L40 49 L50 38" fill="none" stroke="#00ff9d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
-
-    <!-- Right Emblem: Network & 3D Systems Node (Cisco / Unity) -->
-    <g filter="url(#neonSoft)">
-      <circle cx="790" cy="150" r="40" fill="#081226" fill-opacity="0.82" stroke="#3b82f6" stroke-width="1.4" stroke-dasharray="8 5" class="rotSlow"/>
-      <circle cx="790" cy="150" r="28" fill="none" stroke="#00f0ff" stroke-width="1.2" opacity="0.8"/>
-      <!-- Isometric 3D Cube -->
-      <polygon points="790,128 809,139 809,161 790,172 771,161 771,139" fill="#0b1b36" stroke="#00f0ff" stroke-width="1.6"/>
-      <polyline points="771,139 790,150 809,139" fill="none" stroke="#00f0ff" stroke-width="1.4"/>
-      <line x1="790" y1="150" x2="790" y2="172" stroke="#00f0ff" stroke-width="1.4"/>
-      <circle cx="790" cy="150" r="3" fill="#00ff9d"/>
-    </g>
-
-    <!-- Top Enterprise HUD Header -->
-    <g font-family="Consolas, 'Fira Code', monospace" font-size="11" letter-spacing="1.8">
-      <text x="28" y="32" fill="#00f0ff" opacity="0.9">NODE://VIRTUALBRAINZ.SEC</text>
-      <circle cx="222" cy="28" r="3.4" fill="#00ff9d" filter="url(#neonSoft)" class="pulseSlow"/>
-      <text x="233" y="32" fill="#00ff9d">OPERATIONAL</text>
-
-      <!-- Signal Bars -->
-      <g transform="translate(700, 20)" fill="#00f0ff">
-        <rect x="0" y="0" width="3" height="12" rx="1" class="eq1"/>
-        <rect x="6" y="0" width="3" height="12" rx="1" fill="#3b82f6" class="eq2"/>
-        <rect x="12" y="0" width="3" height="12" rx="1" fill="#00ff9d" class="eq3"/>
-        <rect x="18" y="0" width="3" height="12" rx="1" fill="#00f0ff" class="eq1"/>
-      </g>
-      <text x="732" y="32" fill="#94a3b8">SEC-OPS // v3.0</text>
-    </g>
-
-    <!-- Main Corporate Cyberpunk Title -->
-    <g text-anchor="middle" font-family="'Segoe UI', 'Trebuchet MS', sans-serif" font-weight="800" letter-spacing="8">
-      <text x="450" y="136" font-size="54" fill="#00f0ff" class="glitchCyan" filter="url(#neonSoft)">VIRTUALBRAINZ</text>
-      <text x="450" y="136" font-size="54" fill="#ff2a6d" class="glitchRed" filter="url(#neonSoft)">VIRTUALBRAINZ</text>
-      <text x="450" y="136" font-size="54" fill="url(#titleGrad)" filter="url(#neonStrong)" class="pulseSlow">VIRTUALBRAINZ</text>
-    </g>
-
-    <!-- Corporate Tagline Bar -->
-    <g transform="translate(178, 158)">
-      <rect x="0" y="0" width="544" height="32" rx="6" fill="#071022" fill-opacity="0.9" stroke="url(#borderGrad)" stroke-width="1.4" filter="url(#neonSoft)"/>
-      <text x="272" y="21" text-anchor="middle" font-family="Consolas, 'Fira Code', monospace" font-size="12.5" font-weight="700" fill="#e2f8ff" letter-spacing="2">
-        FULL-STACK ENGINEERING • CYBERSECURITY • CISCO • UNITY
+    <!-- Status Pill (Top Left) -->
+    <g transform="translate(48, 36)">
+      <rect x="0" y="0" width="166" height="24" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+      <circle cx="15" cy="12" r="3.2" fill="#10b981" class="pulseDot"/>
+      <text x="27" y="15.5" font-family="Consolas, 'Fira Code', monospace" font-size="10.5" fill="#cbd5e1" letter-spacing="1.2">
+        SYSTEM OPERATIONAL
       </text>
     </g>
 
-    <!-- Bottom Technical Footer Tag -->
-    <text x="450" y="276" text-anchor="middle" font-family="Consolas, 'Fira Code', monospace" font-size="11" fill="#60a5fa" letter-spacing="3.2">
-      [ SECURE ARCHITECTURE // NETWORK INFRASTRUCTURE // REAL-TIME SYSTEMS ]
+    <!-- Main Typography (Left-aligned executive layout) -->
+    <text x="48" y="124" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="48" font-weight="700" letter-spacing="3.5" fill="url(#titleGrad)">
+      VIRTUALBRAINZ
     </text>
 
-    <!-- Sweeping Scanline -->
-    <rect x="0" y="0" width="900" height="18" fill="url(#borderGrad)" class="scanBeam" opacity="0.12"/>
+    <text x="50" y="156" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="400" fill="#94a3b8" letter-spacing="0.4">
+      Software Engineering  ·  Cybersecurity  ·  Cisco Networking  ·  Unity 3D
+    </text>
 
-    <!-- Technical Corner Brackets -->
-    <g stroke="#00f0ff" stroke-width="2" fill="none" filter="url(#neonSoft)" opacity="0.9">
-      <path d="M20 42 L20 20 L42 20"/>
-      <path d="M858 20 L880 20 L880 42"/>
-      <path d="M20 258 L20 280 L42 280" stroke="#00ff9d"/>
-      <path d="M858 280 L880 280 L880 258" stroke="#00ff9d"/>
-    </g>
+    <!-- Subtle Bottom Metadata Line -->
+    <line x1="48" y1="196" x2="540" y2="196" stroke="#1e293b" stroke-width="1"/>
+    <text x="48" y="220" font-family="Consolas, 'Fira Code', monospace" font-size="11.5" fill="#64748b" letter-spacing="1.4">
+      SECURE ARCHITECTURE  //  INFRASTRUCTURE  //  REAL-TIME INTERACTIVE SYSTEMS
+    </text>
   </g>
 
-  <!-- Outer Frame -->
-  <rect x="6" y="6" width="888" height="288" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="2" filter="url(#neonSoft)"/>
+  <!-- Crisp 1px Border -->
+  <rect x="1" y="1" width="898" height="258" rx="12" fill="none" stroke="#1e293b" stroke-width="1.2"/>
 </svg>

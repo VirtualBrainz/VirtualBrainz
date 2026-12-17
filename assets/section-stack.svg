@@ -1,19 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 50" width="880" height="50" role="img" aria-label="Core Competencies and Tech Stack">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#00f0ff"/>
-      <stop offset="50%" stop-color="#3b82f6"/>
-      <stop offset="100%" stop-color="#00ff9d"/>
-    </linearGradient>
-    <filter id="glow" x="-15%" y="-40%" width="130%" height="180%">
-      <feGaussianBlur stdDeviation="2.5" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
-  <line x1="20" y1="25" x2="185" y2="25" stroke="url(#g)" stroke-width="1.4" opacity="0.6"/>
-  <line x1="695" y1="25" x2="860" y2="25" stroke="url(#g)" stroke-width="1.4" opacity="0.6"/>
-  <polygon points="202,8 678,8 692,25 678,42 202,42 188,25" fill="#071022" stroke="url(#g)" stroke-width="1.6" filter="url(#glow)"/>
-  <text x="440" y="30" text-anchor="middle" font-family="Consolas, 'Fira Code', monospace" font-size="14" font-weight="700" fill="#e2f8ff" letter-spacing="2.8" filter="url(#glow)">
-    01 // CORE COMPETENCIES &amp; TECH STACK
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 38" width="900" height="38" role="img" aria-label="01 Core Competencies and Tech Stack">
+  <rect x="2" y="10" width="3" height="18" rx="1.5" fill="#38bdf8"/>
+  <text x="16" y="24" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="#f1f5f9" letter-spacing="2.2">
+    01  //  CORE COMPETENCIES &amp; TECH STACK
   </text>
+  <line x1="365" y1="19" x2="898" y2="19" stroke="#1e293b" stroke-width="1"/>
 </svg>
