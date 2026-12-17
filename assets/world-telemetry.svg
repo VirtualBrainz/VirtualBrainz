@@ -24,7 +24,7 @@
     GLOBAL TELEMETRY  ·  WORLD CLOCK &amp; METEOROLOGY
   </text>
   <text x="876" y="22" text-anchor="end" font-family="Consolas, 'Fira Code', monospace" font-size="10" fill="#64748b" letter-spacing="0.8">
-    SYNC: 2026-12-17 00:12 UTC
+    SYNC: 2026-12-17 06:54 UTC
   </text>
 
   
@@ -38,16 +38,16 @@
       <path d="M5.5 15h8.8a3.2 3.2 0 0 0 .3-6.4 4.2 4.2 0 0 0-8-1A2.8 2.8 0 0 0 5.5 15z"/>
     </g>
 
-    <text x="38" y="122" font-family="'Segoe UI', -apple-system, sans-serif" font-size="31" font-weight="700" fill="#f8fafc" letter-spacing="1">18:12</text>
-    <text x="38" y="140" font-family="Consolas, 'Fira Code', monospace" font-size="10" fill="#64748b" letter-spacing="0.8">WED 16 DEC  ·  UTC-6</text>
+    <text x="38" y="122" font-family="'Segoe UI', -apple-system, sans-serif" font-size="31" font-weight="700" fill="#f8fafc" letter-spacing="1">00:54</text>
+    <text x="38" y="140" font-family="Consolas, 'Fira Code', monospace" font-size="10" fill="#64748b" letter-spacing="0.8">THU 17 DEC  ·  UTC-6</text>
 
     <line x1="38" y1="154" x2="214" y2="154" stroke="#1e293b" stroke-width="1"/>
 
-    <text x="38" y="176" font-family="'Segoe UI', -apple-system, sans-serif" font-size="17" font-weight="600" fill="#38bdf8">21°C</text>
+    <text x="38" y="176" font-family="'Segoe UI', -apple-system, sans-serif" font-size="17" font-weight="600" fill="#38bdf8">14°C</text>
     <text x="214" y="175" text-anchor="end" font-family="Consolas, 'Fira Code', monospace" font-size="9.5" fill="#cbd5e1">OVERCAST</text>
 
-    <text x="38" y="196" font-family="Consolas, 'Fira Code', monospace" font-size="9.5" fill="#64748b">HUM 38%</text>
-    <text x="214" y="196" text-anchor="end" font-family="Consolas, 'Fira Code', monospace" font-size="9.5" fill="#64748b">WIND 6 km/h</text>
+    <text x="38" y="196" font-family="Consolas, 'Fira Code', monospace" font-size="9.5" fill="#64748b">HUM 67%</text>
+    <text x="214" y="196" text-anchor="end" font-family="Consolas, 'Fira Code', monospace" font-size="9.5" fill="#64748b">WIND 3 km/h</text>
   </g>
 
   <!-- NEW YORK -->
@@ -60,8 +60,8 @@
       <path d="M15.5 12.8A6.5 6.5 0 0 1 7.2 4.5a6.5 6.5 0 1 0 8.3 8.3z"/>
     </g>
 
-    <text x="254" y="122" font-family="'Segoe UI', -apple-system, sans-serif" font-size="31" font-weight="700" fill="#f8fafc" letter-spacing="1">19:12</text>
-    <text x="254" y="140" font-family="Consolas, 'Fira Code', monospace" font-size="10" fill="#64748b" letter-spacing="0.8">WED 16 DEC  ·  UTC-5</text>
+    <text x="254" y="122" font-family="'Segoe UI', -apple-system, sans-serif" font-size="31" font-weight="700" fill="#f8fafc" letter-spacing="1">01:54</text>
+    <text x="254" y="140" font-family="Consolas, 'Fira Code', monospace" font-size="10" fill="#64748b" letter-spacing="0.8">THU 17 DEC  ·  UTC-5</text>
 
     <line x1="254" y1="154" x2="430" y2="154" stroke="#1e293b" stroke-width="1"/>
 
@@ -69,7 +69,7 @@
     <text x="430" y="175" text-anchor="end" font-family="Consolas, 'Fira Code', monospace" font-size="9.5" fill="#cbd5e1">CLEAR SKY</text>
 
     <text x="254" y="196" font-family="Consolas, 'Fira Code', monospace" font-size="9.5" fill="#64748b">HUM 69%</text>
-    <text x="430" y="196" text-anchor="end" font-family="Consolas, 'Fira Code', monospace" font-size="9.5" fill="#64748b">WIND 24 km/h</text>
+    <text x="430" y="196" text-anchor="end" font-family="Consolas, 'Fira Code', monospace" font-size="9.5" fill="#64748b">WIND 14 km/h</text>
   </g>
 
   <!-- LONDON -->
@@ -78,20 +78,20 @@
     <rect x="470" y="64" width="40" height="18" rx="4" fill="#0f172a"/>
     <text x="490" y="76.5" text-anchor="middle" font-family="Consolas, 'Fira Code', monospace" font-size="10" font-weight="700" fill="#64748b" letter-spacing="1">LON</text>
     <text x="518" y="76.5" font-family="Consolas, 'Fira Code', monospace" font-size="10.5" fill="#94a3b8" letter-spacing="0.8">LONDON</text>
-    <g transform="translate(622,62)" stroke="#cbd5e1" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M15.5 12.8A6.5 6.5 0 0 1 7.2 4.5a6.5 6.5 0 1 0 8.3 8.3z"/>
+    <g transform="translate(622,62)" stroke="#cbd5e1" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5.5 15h8.8a3.2 3.2 0 0 0 .3-6.4 4.2 4.2 0 0 0-8-1A2.8 2.8 0 0 0 5.5 15z"/>
     </g>
 
-    <text x="470" y="122" font-family="'Segoe UI', -apple-system, sans-serif" font-size="31" font-weight="700" fill="#f8fafc" letter-spacing="1">00:12</text>
+    <text x="470" y="122" font-family="'Segoe UI', -apple-system, sans-serif" font-size="31" font-weight="700" fill="#f8fafc" letter-spacing="1">06:54</text>
     <text x="470" y="140" font-family="Consolas, 'Fira Code', monospace" font-size="10" fill="#64748b" letter-spacing="0.8">THU 17 DEC  ·  UTC+0</text>
 
     <line x1="470" y1="154" x2="646" y2="154" stroke="#1e293b" stroke-width="1"/>
 
-    <text x="470" y="176" font-family="'Segoe UI', -apple-system, sans-serif" font-size="17" font-weight="600" fill="#94a3b8">7°C</text>
-    <text x="646" y="175" text-anchor="end" font-family="Consolas, 'Fira Code', monospace" font-size="9.5" fill="#cbd5e1">CLEAR SKY</text>
+    <text x="470" y="176" font-family="'Segoe UI', -apple-system, sans-serif" font-size="17" font-weight="600" fill="#94a3b8">6°C</text>
+    <text x="646" y="175" text-anchor="end" font-family="Consolas, 'Fira Code', monospace" font-size="9.5" fill="#cbd5e1">OVERCAST</text>
 
-    <text x="470" y="196" font-family="Consolas, 'Fira Code', monospace" font-size="9.5" fill="#64748b">HUM 88%</text>
-    <text x="646" y="196" text-anchor="end" font-family="Consolas, 'Fira Code', monospace" font-size="9.5" fill="#64748b">WIND 9 km/h</text>
+    <text x="470" y="196" font-family="Consolas, 'Fira Code', monospace" font-size="9.5" fill="#64748b">HUM 89%</text>
+    <text x="646" y="196" text-anchor="end" font-family="Consolas, 'Fira Code', monospace" font-size="9.5" fill="#64748b">WIND 6 km/h</text>
   </g>
 
   <!-- TOKYO -->
@@ -101,21 +101,21 @@
     <text x="706" y="76.5" text-anchor="middle" font-family="Consolas, 'Fira Code', monospace" font-size="10" font-weight="700" fill="#64748b" letter-spacing="1">TYO</text>
     <text x="734" y="76.5" font-family="Consolas, 'Fira Code', monospace" font-size="10.5" fill="#94a3b8" letter-spacing="0.8">TOKYO</text>
     <g transform="translate(838,62)" stroke="#cbd5e1" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M5.5 13h8.8a3 3 0 0 0 .3-6 4 4 0 0 0-7.7-1A2.7 2.7 0 0 0 5.5 13z"/>
-      <line x1="7.5" y1="15.5" x2="6.5" y2="18"/>
-      <line x1="11" y1="15.5" x2="10" y2="18"/>
-      <line x1="14.5" y1="15.5" x2="13.5" y2="18"/>
+      <circle cx="8" cy="7.5" r="3"/>
+      <line x1="8" y1="2" x2="8" y2="3"/>
+      <line x1="2.5" y1="7.5" x2="3.5" y2="7.5"/>
+      <path d="M7.5 16.5h7.2a3.2 3.2 0 0 0 .3-6.4 4.2 4.2 0 0 0-8-1A2.8 2.8 0 0 0 7.5 16.5z" fill="#0b1120"/>
     </g>
 
-    <text x="686" y="122" font-family="'Segoe UI', -apple-system, sans-serif" font-size="31" font-weight="700" fill="#f8fafc" letter-spacing="1">09:12</text>
+    <text x="686" y="122" font-family="'Segoe UI', -apple-system, sans-serif" font-size="31" font-weight="700" fill="#f8fafc" letter-spacing="1">15:54</text>
     <text x="686" y="140" font-family="Consolas, 'Fira Code', monospace" font-size="10" fill="#64748b" letter-spacing="0.8">THU 17 DEC  ·  UTC+9</text>
 
     <line x1="686" y1="154" x2="862" y2="154" stroke="#1e293b" stroke-width="1"/>
 
-    <text x="686" y="176" font-family="'Segoe UI', -apple-system, sans-serif" font-size="17" font-weight="600" fill="#94a3b8">5°C</text>
-    <text x="862" y="175" text-anchor="end" font-family="Consolas, 'Fira Code', monospace" font-size="9.5" fill="#cbd5e1">RAIN</text>
+    <text x="686" y="176" font-family="'Segoe UI', -apple-system, sans-serif" font-size="17" font-weight="600" fill="#94a3b8">6°C</text>
+    <text x="862" y="175" text-anchor="end" font-family="Consolas, 'Fira Code', monospace" font-size="9.5" fill="#cbd5e1">PARTLY CLOUDY</text>
 
-    <text x="686" y="196" font-family="Consolas, 'Fira Code', monospace" font-size="9.5" fill="#64748b">HUM 92%</text>
-    <text x="862" y="196" text-anchor="end" font-family="Consolas, 'Fira Code', monospace" font-size="9.5" fill="#64748b">WIND 6 km/h</text>
+    <text x="686" y="196" font-family="Consolas, 'Fira Code', monospace" font-size="9.5" fill="#64748b">HUM 96%</text>
+    <text x="862" y="196" text-anchor="end" font-family="Consolas, 'Fira Code', monospace" font-size="9.5" fill="#64748b">WIND 4 km/h</text>
   </g>
 </svg>
